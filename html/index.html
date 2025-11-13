@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnyxPass - Battle Pass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="battlepass-container" class="hidden">
+        <div class="battlepass-card">
+            <div class="battlepass-header">
+                <h1>🎮 Battle Pass</h1>
+                <button class="close-btn" onclick="closeUI()">✕</button>
+            </div>
+            
+            <div class="battlepass-content">
+                <div class="progress-section">
+                    <div class="progress-info">
+                        <span class="points-text" id="points-text">0 / 1000</span>
+                        <span class="progress-percent" id="progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                </div>
+                
+                <div class="reward-section">
+                    <h2>🏆 Jaeize Nahayi</h2>
+                    <div class="reward-item">
+                        <div class="reward-icon">🚗</div>
+                        <div class="reward-info">
+                            <h3 id="reward-vehicle">Neon</h3>
+                            <p>Mashin Vizhe Battle Pass</p>
+                        </div>
+                    </div>
+                    
+                    <div class="reward-status" id="reward-status">
+                        <p>Baraye daryaft jaeize, battle pass ra takmil konid!</p>
+                    </div>
+                    
+                    <button class="claim-btn" id="claim-btn" onclick="claimReward()" disabled>
+                        Daryaft Jaeize
+                    </button>
+                </div>
+                
+                <div class="info-section">
+                    <h3>📋 Ettelaat</h3>
+                    <ul>
+                        <li>Ba faaliat dar server emtiaz kasb konid</li>
+                        <li>Ranandegi, payade royi va tirandazi emtiaz midahad</li>
+                        <li>Pas az takmil battle pass, jaeize khod ra daryaft konid</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
